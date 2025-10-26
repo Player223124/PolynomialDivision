@@ -1,0 +1,4 @@
+﻿  main.cpp
+C:\Dstu\8sem\Algebra\Lab1\Lab1\main.cpp(20,31): warning C4244: =: преобразование "unsigned __int64" в "float", возможна потеря данных
+C:\Dstu\8sem\Algebra\Lab1\Lab1\main.cpp(52,15): warning C4267: инициализация: преобразование из "size_t" в "short"; возможна потеря данных
+  Lab1.vcxproj -> C:\Dstu\8sem\Algebra\Lab1\x64\Debug\Lab1.exe
